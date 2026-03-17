@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Moody</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<!-- LOGIN -->
+
+<div id="loginScreen" class="screen">
+
+<div class="loginCard">
+
+<h1 class="logo">MOODY</h1>
+
+<input id="user" placeholder="Usuario">
+
+<input id="pass" type="password" placeholder="Contraseña">
+
+<button onclick="login()">Entrar / Registrar</button>
+
+</div>
+
+</div>
+
+
+
+<!-- APP -->
+
+<div id="appScreen" class="hidden">
+
+<header>
+
+<h1 class="logoTop">MOODY</h1>
+
+<div class="perfil">
+
+<span id="perfilNombre"></span>
+
+<button onclick="logout()">Salir</button>
+
+</div>
+
+</header>
+
+
+
+<div class="layout">
+
+<!-- EMOJIS -->
+
+<section>
+
+<h2>Traductor Emoji</h2>
+
+<input id="emojiInput" placeholder="Escribe o toca un emoji">
+
+<button onclick="traducir()">Traducir</button>
+
+<p id="resultado"></p>
+
+<div id="emojiGrid"></div>
+
+</section>
+
+
+
+<!-- USUARIOS -->
+
+<section>
+
+<h2>Usuarios</h2>
+
+<input id="buscarUsuario" placeholder="Buscar usuario" oninput="buscarUsuarios()">
+
+<div id="listaUsuarios"></div>
+
+</section>
+
+
+
+<!-- CHAT -->
+
+<section>
+
+<h2 id="chatTitulo">Chat</h2>
+
+<div id="chatBox"></div>
+
+<input id="mensaje" placeholder="Mensaje">
+
+<button onclick="enviarMensaje()">Enviar</button>
+
+</section>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
